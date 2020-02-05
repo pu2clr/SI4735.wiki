@@ -10,6 +10,6 @@ This library has been successfully tested on Arduino Pro Mini 3.3V; Arduino UNO 
 
 
 
-See the complete documentation on [Si4735 Library for Arduino](https://github.com/pu2clr/SI4735)
+See the complete documentation on page [Si4735 Library for Arduino](https://github.com/pu2clr/SI4735)
 
 
